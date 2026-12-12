@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`8375ca3`](https://github.com/stdlib-js/stdlib/commit/8375ca32a753bdf74e7824678075ef30ea84b057) - **chore:** clean-up [(#17414)](https://github.com/stdlib-js/stdlib/pull/17414) _(by Philipp Burckhardt)_
 -   [`3a4765c`](https://github.com/stdlib-js/stdlib/commit/3a4765c13676e7d78b72feb7ee61e4e041e8f5fc) - **bench:** add benchmarks [(#12227)](https://github.com/stdlib-js/stdlib/pull/12227) _(by Philipp Burckhardt, Athan Reines)_
 -   [`b71a63d`](https://github.com/stdlib-js/stdlib/commit/b71a63d212d3943412faa229884d0ee56ee429da) - **style:** remove stray spaces [(#13248)](https://github.com/stdlib-js/stdlib/pull/13248) _(by Philipp Burckhardt)_
 
